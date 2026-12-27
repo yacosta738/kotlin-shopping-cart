@@ -52,7 +52,7 @@
     "lint-staged": "12.1.4",
     "prettier": "2.5.1",
     "prettier-plugin-java": "1.6.0",
-    "prettier-plugin-packagejson": "2.2.15"
+    "prettier-plugin-packagejson": "2.5.22"
   },
   "engines": {
     "node": ">=16.13.1"
